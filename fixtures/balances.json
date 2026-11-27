@@ -1,0 +1,23 @@
+[
+  {
+    "link": "MAP-1",
+    "snapshotAt": "2027-03-10T09:00:00Z",
+    "ledgerBalance": 98000,
+    "settled": 90000,
+    "snapshot": "S-1"
+  },
+  {
+    "link": "MAP-2",
+    "snapshotAt": "2027-03-11T09:00:00Z",
+    "ledgerBalance": 70000,
+    "settled": 70000,
+    "snapshot": "S-2"
+  },
+  {
+    "link": "MAP-3",
+    "snapshotAt": "2027-03-10T09:00:00Z",
+    "ledgerBalance": 50000,
+    "settled": 50000,
+    "snapshot": "S-3"
+  }
+]

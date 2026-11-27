@@ -1,0 +1,119 @@
+{
+  "feeds": {
+    "old-batch": [
+      {
+        "batch": "B71",
+        "arrivedAt": "2027-03-10T10:30:00Z",
+        "entries": [
+          {
+            "id": "O-1",
+            "currency": "HKD",
+            "state": "part-paid",
+            "paid": 12000,
+            "clearingRef": "CL-44"
+          },
+          {
+            "id": "O-2",
+            "currency": "HKD",
+            "state": "pending",
+            "paid": 0,
+            "clearingRef": "CL-50"
+          }
+        ]
+      },
+      {
+        "batch": "B72",
+        "arrivedAt": "2027-03-10T11:30:00Z",
+        "entries": [
+          {
+            "id": "O-1",
+            "currency": "HKD",
+            "state": "part-paid",
+            "paid": 12000,
+            "clearingRef": "CL-46",
+            "corrects": "CL-44"
+          }
+        ]
+      },
+      {
+        "batch": "B73",
+        "arrivedAt": "2027-03-10T13:00:00Z",
+        "entries": [
+          {
+            "id": "O-1",
+            "currency": "HKD",
+            "state": "remainder-refused",
+            "paid": 12000,
+            "clearingRef": "CL-46"
+          },
+          {
+            "id": "O-2",
+            "currency": "HKD",
+            "state": "settled",
+            "paid": 8000,
+            "clearingRef": "CL-50"
+          }
+        ]
+      }
+    ],
+    "new-clearing": [
+      {
+        "event": "N15",
+        "id": "N-1",
+        "state": "accepted",
+        "settled": 0,
+        "at": "2027-03-10T09:10:00Z"
+      },
+      {
+        "event": "N18",
+        "id": "N-1",
+        "state": "settled",
+        "settled": 4000,
+        "at": "2027-03-10T09:20:00Z"
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "source": "old-clearing",
+      "op": "cancel",
+      "ref": "O-1",
+      "replies": [
+        {
+          "http": 202,
+          "body": {
+            "state": "stop-requested"
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "remainder-refused",
+            "batch": "B73"
+          }
+        }
+      ]
+    },
+    {
+      "source": "new-clearing",
+      "op": "status",
+      "ref": "N-1",
+      "replies": [
+        {
+          "http": 200,
+          "body": {
+            "state": "accepted",
+            "event": "N15"
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "settled",
+            "event": "N18"
+          }
+        }
+      ]
+    }
+  ]
+}

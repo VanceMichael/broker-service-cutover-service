@@ -1,0 +1,20 @@
+[
+  {
+    "change": "B-1",
+    "link": "MAP-1",
+    "active": "BANK-1",
+    "requested": "BANK-4",
+    "requestedAt": "2027-03-10T09:03:00Z",
+    "reviewedAt": null,
+    "state": "pending"
+  },
+  {
+    "change": "B-2",
+    "link": "MAP-2",
+    "active": "BANK-2",
+    "requested": null,
+    "requestedAt": "2027-03-01T10:00:00Z",
+    "reviewedAt": "2027-03-01T11:00:00Z",
+    "state": "confirmed"
+  }
+]

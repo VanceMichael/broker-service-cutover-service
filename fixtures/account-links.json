@@ -1,0 +1,32 @@
+[
+  {
+    "link": "MAP-1",
+    "ledger": "ledger-a",
+    "oldAccount": "09",
+    "currency": "HKD",
+    "customer": "person-c",
+    "newAccount": "NEW-H1",
+    "state": "confirmed",
+    "cutAt": "2027-03-10T09:00:00Z"
+  },
+  {
+    "link": "MAP-2",
+    "ledger": "ledger-b",
+    "oldAccount": "09",
+    "currency": "USD",
+    "customer": "person-c",
+    "newAccount": "NEW-U1",
+    "state": "confirmed",
+    "cutAt": "2027-03-11T09:00:00Z"
+  },
+  {
+    "link": "MAP-3",
+    "ledger": "ledger-c",
+    "oldAccount": "09",
+    "currency": "HKD",
+    "customer": "person-d",
+    "newAccount": null,
+    "state": "review",
+    "cutAt": "2027-03-10T09:00:00Z"
+  }
+]

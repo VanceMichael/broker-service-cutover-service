@@ -1,0 +1,52 @@
+[
+  {
+    "id": "O-1",
+    "ledger": "ledger-a",
+    "account": "09",
+    "currency": "HKD",
+    "side": "out",
+    "acceptedAt": "2027-03-10T08:50:00Z",
+    "amount": 18000,
+    "beneficiary": "BANK-1"
+  },
+  {
+    "id": "O-2",
+    "ledger": "ledger-a",
+    "account": "09",
+    "currency": "HKD",
+    "side": "in",
+    "acceptedAt": "2027-03-10T08:54:00Z",
+    "amount": 8000,
+    "beneficiary": null
+  },
+  {
+    "id": "O-3",
+    "ledger": "ledger-b",
+    "account": "09",
+    "currency": "USD",
+    "side": "out",
+    "acceptedAt": "2027-03-11T08:58:00Z",
+    "amount": 7000,
+    "beneficiary": "BANK-2"
+  },
+  {
+    "id": "N-1",
+    "ledger": "new",
+    "account": "NEW-H1",
+    "currency": "HKD",
+    "side": "out",
+    "acceptedAt": "2027-03-10T09:09:00Z",
+    "amount": 4000,
+    "beneficiary": "BANK-1"
+  },
+  {
+    "id": "O-4",
+    "ledger": "ledger-c",
+    "account": "09",
+    "currency": "HKD",
+    "side": "out",
+    "acceptedAt": "2027-03-10T08:59:00Z",
+    "amount": 1000,
+    "beneficiary": "BANK-3"
+  }
+]
